@@ -72,7 +72,9 @@ The original training environment used Python 3.10, NumPy 1.26.4, SciPy 1.12.0, 
 
 ## Citation and license
 
-Dikmen, İ. C. *İstinye TRACE for atmospheric monitoring schedules*, version 1.0.0. [Citation metadata](CITATION.cff).
+Dikmen, İ. C. (2027). *İstinye TRACE for atmospheric monitoring schedules* (v1.0.0) [Software]. Zenodo. [https://doi.org/10.5281/zenodo.25878609](https://doi.org/10.5281/zenodo.25878609)
+
+[Archived release](https://zenodo.org/records/25878609) · [Citation metadata](CITATION.cff)
 
 The [MIT license](LICENSE) covers the software. The data retain the terms of their respective providers.
 
