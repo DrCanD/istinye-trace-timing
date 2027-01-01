@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this release."
+type: software
+title: "İstinye TRACE for atmospheric monitoring schedules"
+version: "1.0.0"
+authors:
+  - family-names: "Dikmen"
+    given-names: "İsmail Can"
+    orcid: "https://orcid.org/0000-0002-7747-7777"
+    affiliation: "İstinye University, Istanbul, Türkiye"
+repository-code: "https://github.com/DrCanD/istinye-trace-timing"
+license: MIT
+abstract: >-
+  Research software for The hidden value of timing in atmospheric monitoring.
+  It compares how 28 days of local observations can be scheduled to reconstruct
+  daily nitrogen dioxide, carbon dioxide, methane and nitrous oxide concentrations
+  at 66 European stations. The analysis reproduces the reported errors, uncertainty
+  intervals, seasonal comparisons and Istanbul case study from derived data.
+  The model implementation is included separately from the offline analysis.
+keywords:
+  - atmospheric monitoring
+  - sampling design
+  - air quality
+  - greenhouse gases
+  - time series

@@ -70,9 +70,15 @@ The original training environment used Python 3.10, NumPy 1.26.4, SciPy 1.12.0, 
 
 </details>
 
+## Citation and license
+
+Dikmen, İ. C. *İstinye TRACE for atmospheric monitoring schedules*, version 1.0.0. [Citation metadata](CITATION.cff).
+
+The [MIT license](LICENSE) covers the software. The data retain the terms of their respective providers.
+
 ## Data sources and attribution
 
-Hourly measurements were quality screened and aggregated to UTC days with at least 18 valid hours. The archived inputs are derived errors, statistics, metadata and availability indicators. Source data retain their providers' terms.
+Hourly measurements were quality screened and aggregated to UTC days with at least 18 valid hours. The archived inputs are derived errors, statistics, metadata and availability indicators.
 
 - Adame et al., [European atmospheric CO₂, CH₄ and N₂O mole fraction data product](https://doi.org/10.18160/34ZE-9GFV), ICOS ERIC Carbon Portal, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [European Environment Agency verified E1a measurements](https://www.eea.europa.eu/en/datahub/datahubitem-view/778ef9f5-6293-4846-badd-56a29c70880d) and [Istanbul Metropolitan Municipality air quality records](https://data.ibb.gov.tr/dataset/602bd2c7-8480-404d-b52d-41d0dd906b7b).
